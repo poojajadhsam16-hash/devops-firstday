@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apply - NewAge University</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">NewAge<span>University</span></div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#form">Admission Form</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2>Admission Form</h2>
+      <form id="form" class="admission-form" action="#" method="post">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="studentName">Full Name</label>
+            <input type="text" id="studentName" name="studentName" required>
+          </div>
+          <div class="form-group">
+            <label for="uid">Student UID</label>
+            <input type="text" id="uid" name="uid" required>
+          </div>
+          <div class="form-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+          </div>
+          <div class="form-group">
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required>
+          </div>
+          <div class="form-group address-full">
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="4" required></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary full-width">Submit Application</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 NewAge University. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
